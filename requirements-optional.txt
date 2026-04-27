@@ -1,5 +1,5 @@
 windrose>=1.6.8
 ipython
-ipywidgets>=7.6.3
+ipywidgets>=8.1.8
 jsonpickle
 timezonefinder

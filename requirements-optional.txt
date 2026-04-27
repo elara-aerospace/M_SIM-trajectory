@@ -1,4 +1,4 @@
-windrose>=1.6.8
+windrose>=1.9.2
 ipython
 ipywidgets>=7.6.3
 jsonpickle
